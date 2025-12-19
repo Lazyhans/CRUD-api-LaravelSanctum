@@ -17,11 +17,11 @@ class KelasSeeder extends Seeder
         $guruIds = DB::table('gurus')->pluck('id')->toArray();
 
         $kelas = [
-            ['nama_kelas' => 'X-A', 'wali_kelas' => $guruIds[0] ?? null, 'created_at' => $now, 'updated_at' => $now],
-            ['nama_kelas' => 'X-B', 'wali_kelas' => $guruIds[1] ?? null, 'created_at' => $now, 'updated_at' => $now],
-            ['nama_kelas' => 'XI-A', 'wali_kelas' => $guruIds[2] ?? null, 'created_at' => $now, 'updated_at' => $now],
-            ['nama_kelas' => 'XI-B', 'wali_kelas' => $guruIds[3] ?? null, 'created_at' => $now, 'updated_at' => $now],
-            ['nama_kelas' => 'XII-A', 'wali_kelas' => $guruIds[4] ?? null, 'created_at' => $now, 'updated_at' => $now],
+            ['nama_kelas' => 'X-1', 'wali_kelas' => $guruIds[0] ?? null, 'created_at' => $now, 'updated_at' => $now],
+            ['nama_kelas' => 'X-2', 'wali_kelas' => $guruIds[1] ?? null, 'created_at' => $now, 'updated_at' => $now],
+            ['nama_kelas' => 'XI-3', 'wali_kelas' => $guruIds[2] ?? null, 'created_at' => $now, 'updated_at' => $now],
+            ['nama_kelas' => 'XI-4', 'wali_kelas' => $guruIds[3] ?? null, 'created_at' => $now, 'updated_at' => $now],
+            ['nama_kelas' => 'XII-5', 'wali_kelas' => $guruIds[4] ?? null, 'created_at' => $now, 'updated_at' => $now],
         ];
 
         DB::table('kelas')->insert($kelas);

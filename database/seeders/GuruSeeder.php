@@ -15,11 +15,11 @@ class GuruSeeder extends Seeder
         $now = now();
 
         $gurus = [
-            ['nama' => 'Ahmad Fauzi', 'nip' => 'GURU001', 'mata_pelajaran' => 'Matematika', 'created_at' => $now, 'updated_at' => $now],
-            ['nama' => 'Siti Nurhayati', 'nip' => 'GURU002', 'mata_pelajaran' => 'Bahasa Indonesia', 'created_at' => $now, 'updated_at' => $now],
-            ['nama' => 'Budi Santoso', 'nip' => 'GURU003', 'mata_pelajaran' => 'IPA', 'created_at' => $now, 'updated_at' => $now],
-            ['nama' => 'Rina Maulida', 'nip' => 'GURU004', 'mata_pelajaran' => 'Sejarah', 'created_at' => $now, 'updated_at' => $now],
-            ['nama' => 'Dedi Kurniawan', 'nip' => 'GURU005', 'mata_pelajaran' => 'Pendidikan Jasmani', 'created_at' => $now, 'updated_at' => $now],
+            ['nama' => 'Lisa', 'nip' => 'G345', 'mata_pelajaran' => 'Matematika', 'created_at' => $now, 'updated_at' => $now],
+            ['nama' => 'Burhan', 'nip' => 'G346', 'mata_pelajaran' => 'Bahasa Jawa', 'created_at' => $now, 'updated_at' => $now],
+            ['nama' => 'Arya Pratama', 'nip' => 'G347', 'mata_pelajaran' => 'IPA', 'created_at' => $now, 'updated_at' => $now],
+            ['nama' => 'Abdul Mughni', 'nip' => 'G348', 'mata_pelajaran' => 'Sejarah', 'created_at' => $now, 'updated_at' => $now],
+            ['nama' => 'Dedi Pratama', 'nip' => 'G349', 'mata_pelajaran' => 'Pendidikan Jasmani', 'created_at' => $now, 'updated_at' => $now],
         ];
 
         DB::table('gurus')->insert($gurus);
